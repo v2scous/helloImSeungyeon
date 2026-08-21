@@ -1,0 +1,30 @@
+SEUNGYEON LEE PERSONAL SITE — QUICK EDITING GUIDE
+
+1) Research Interests
+Open index.html and find: <section id="research" ...>
+Each research-interest item is one complete block:
+
+<article class="interest">
+  <span class="interest-index">01</span>
+  <div>
+    <h3>Title</h3>
+    <p>Description</p>
+  </div>
+</article>
+
+- To change text: edit only the text inside <h3>...</h3> and <p>...</p>.
+- To delete an interest: delete the whole <article class="interest"> ... </article> block.
+- The layout automatically closes the gap; no CSS change is needed.
+- If you delete/reorder items, manually renumber 01, 02, 03... if you want sequential numbering.
+
+2) Research Figures
+The two figures are:
+  assets/webpage_fig1.png
+  assets/webpage_fig2.png
+
+You can replace the files with PNG/JPG/WebP/SVG and update the src path in index.html.
+The CSS uses width:100% and height:auto, so the original aspect ratio is preserved automatically.
+
+3) Preview
+Open index.html in Chrome/Edge. After editing and saving, refresh the browser (Ctrl+R).
+For easier editing, open the entire folder in Visual Studio Code.
